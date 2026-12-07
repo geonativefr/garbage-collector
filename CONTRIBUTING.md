@@ -197,7 +197,7 @@ Applies to production code under `src/`. Test assertion literals and realistic f
 - Severity: WARNING
 
 ### Use constructor property promotion
-- Always use constructor property promotion instead of declaring properties separately and assigning them in the constructor body
+- Use constructor property promotion instead of declaring a property separately and assigning it in the constructor body, when promotion suffices; the exceptions are those of "Prefer readonly promoted properties"
 - Severity: ERROR
 
 ### Use PHP attributes for Symfony configuration
