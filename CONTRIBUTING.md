@@ -175,8 +175,9 @@ Applies to production code under `src/`. Test assertion literals and realistic f
 - Remove unused imports, parameters, variables and methods
 - Severity: WARNING
 
-### Omit default null values
-- Do not explicitly set `null` as default when it is already the parameter's default value
+### Omit arguments that repeat their default value
+- At a call site, omit an argument whose value is identical to the parameter's declared default
+- Keep the default in the declaration: `?Type $param = null` is an optional parameter, `?Type $param` a required one
 - Severity: WARNING
 
 ### No FQCN in code
