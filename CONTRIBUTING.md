@@ -122,8 +122,10 @@ Applies to services, value objects and commands. Doctrine-mapped entity properti
 - All service classes are declared `final`
 - Severity: WARNING
 
-### Enums must be string-backed
-- All enums use `string` as their backing type
+### Enums are string-backed unless the value is numeric by nature
+- Back an enum with `string` (`enum Foo: string`): string-backed enums serialize predictably in API responses, database values, and logs
+- Back it with `int` only when the value is a number fixed outside the code — a protocol value, an ISO day number, an existing numeric column
+- Reference: this bundle declares no enum yet
 - Severity: WARNING
 
 ## [naming]
